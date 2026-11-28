@@ -56,7 +56,7 @@ No software installation, browser extension, or account registration is required
 ## Official Tool Pages
 
 - Pinterest Downloader → https://pinsavepro.com/
-- Video Downloader → https://pinsavepro.com/video-downloader
+- Video Downloader → https://pinsavepro.com/en/video-downloader
 - Image Downloader → https://pinsavepro.com/image-downloader
 - GIF Downloader → https://pinsavepro.com/gif-downloader
 - Idea Pin Downloader → https://pinsavepro.com/idea-pin-downloader
