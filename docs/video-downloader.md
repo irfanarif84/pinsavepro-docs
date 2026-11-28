@@ -2,7 +2,7 @@
 
 PinSavePro provides a free Pinterest video downloader for public Pinterest video URLs.
 
-Tool page: https://pinsavepro.com/video-downloader
+Tool page: https://pinsavepro.com/en/video-downloader
 
 ## Steps
 
