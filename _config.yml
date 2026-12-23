@@ -4,6 +4,9 @@ description: Official guides for PinSavePro, a free browser-based downloader for
 plugins:
   - jekyll-sitemap
 
+webmaster_verifications:
+  google: 3J3SRbUppvD270JI2evMF677KdCPm2VptzxCHMHKMVY
+
 # Page descriptions live here so the Markdown files stay clean on GitHub.
 defaults:
   - scope:
