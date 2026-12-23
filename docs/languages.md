@@ -141,6 +141,7 @@ The [terms of service](https://pinsavepro.com/terms) are in English.
 
 **Guides**
 
+- [Panduan menyimpan video Pinterest](id/panduan-video.md)
 - [Cara menyalin link Pinterest](https://pinsavepro.com/id/copy-pinterest-link)
 - [Glosarium Pinterest](https://pinsavepro.com/id/glossary)
 
