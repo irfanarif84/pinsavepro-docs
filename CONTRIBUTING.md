@@ -18,6 +18,6 @@ You are welcome to:
 
 ## Contact
 
-https://pinsavepro.com/contact
+[Contact PinSavePro](https://pinsavepro.com/contact)
 
 Thank you for helping improve our documentation.

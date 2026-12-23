@@ -1,4 +1,4 @@
-# Frequently asked questions
+# PinSavePro frequently asked questions
 
 ## Is PinSavePro free?
 Yes. No account or installation is required.
@@ -17,3 +17,5 @@ No account is required. For details of data collection, retention, cookies and t
 
 ## Where can I find my language?
 See the [website page directory](languages.md). Dedicated tools are not available in every language.
+
+More answers: [Pinterest downloader FAQ](https://pinsavepro.com/faq).

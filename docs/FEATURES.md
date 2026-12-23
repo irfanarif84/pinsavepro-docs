@@ -1,4 +1,4 @@
-# Features
+# PinSavePro features
 
 | Tool | What it does |
 |---|---|
@@ -7,7 +7,8 @@
 | [GIF](gif-downloader.md) | Saves animated media in the available GIF or MP4 format. |
 | [HD / 4K](hd-4k.md) | Offers detected video quality variants without upscaling. |
 | [Idea Pin](idea-pin-downloader.md) | Saves supported exposed media; not necessarily every slide. |
-| Reels and Story | Dedicated tools are available in selected languages; see the directory. |
+| [Pinterest Reels downloader](https://pinsavepro.com/reels-downloader) | Saves vertical video pins as MP4. |
+| [Pinterest Story Pin downloader](https://pinsavepro.com/story-downloader) | Saves available media from Story Pins; not necessarily every page. |
 
 PinSavePro works in a browser without registration or installation. Temporary request limits or media availability can affect downloads. It does not download entire boards or private/deleted pins.
 

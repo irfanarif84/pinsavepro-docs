@@ -1,12 +1,11 @@
-# Changelog
+# PinSavePro changelog
 
 ## Documentation update — 23 December 2026
 
-- Added a centralized multilingual website directory covering six languages.
+- Added a website directory covering six languages, with tools, guides and policies listed under each one.
+- Added direct links to every tool, and updated the browser and device lists.
 - Updated tool documentation, usage instructions, support and policy references.
 - Clarified media availability, quality limitations and request limits.
-
-This entry records documentation changes, not a claim that every website release has been independently verified.
 
 ## Version 1.0
 

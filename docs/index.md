@@ -1,10 +1,15 @@
-# PinSavePro Documentation
+# PinSavePro documentation index
 
 PinSavePro is a free online downloader for supported public Pinterest pins. No account or installation is required.
 
 ## Website and languages
 
-[English](https://pinsavepro.com/) · [Español](https://pinsavepro.com/es) · [Português (Brasil)](https://pinsavepro.com/pt) · [हिन्दी](https://pinsavepro.com/hi) · [Bahasa Indonesia](https://pinsavepro.com/id) · [Русский](https://pinsavepro.com/ru)
+- English: [Pinterest downloader](https://pinsavepro.com/)
+- Español: [Descargar de Pinterest](https://pinsavepro.com/es)
+- Português (Brasil): [Baixar do Pinterest](https://pinsavepro.com/pt)
+- हिन्दी: [Pinterest डाउनलोडर](https://pinsavepro.com/hi)
+- Bahasa Indonesia: [Download Pinterest](https://pinsavepro.com/id)
+- Русский: [Скачать с Пинтерест](https://pinsavepro.com/ru)
 
 [Complete website page directory](languages.md) — tools, guides, support and legal pages by language.
 
