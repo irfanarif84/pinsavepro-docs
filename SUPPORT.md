@@ -1,23 +1,7 @@
 # Support
 
-Need help with PinSavePro?
+Choose your language for support:
 
-## Website
+[English](https://pinsavepro.com/contact) · [Español](https://pinsavepro.com/es/contact) · [Português (Brasil)](https://pinsavepro.com/pt/contact) · [हिन्दी](https://pinsavepro.com/hi/contact) · [Bahasa Indonesia](https://pinsavepro.com/id/contact) · [Русский](https://pinsavepro.com/ru/contact)
 
-https://pinsavepro.com
-
-## Contact
-
-https://pinsavepro.com/contact
-
-## Documentation
-
-See the `/docs` directory for complete documentation.
-
-## Common Topics
-
-- Download Issues
-- Supported Formats
-- Browser Compatibility
-- Privacy
-- Frequently Asked Questions
+For download problems, see [Troubleshooting](docs/troubleshooting.md), [FAQ](docs/FAQ.md) and the [website page directory](docs/languages.md). Report security concerns privately as described in [SECURITY.md](SECURITY.md).

@@ -1,29 +1,9 @@
-# HD / 4K Pinterest Downloader
+# HD / 4K Pinterest Video Downloader
 
-PinSavePro downloads Pinterest media in the highest quality available from the original source.
+## Open the tool
 
-## Features
+[English](https://pinsavepro.com/hd-4k) · [Español](https://pinsavepro.com/es/hd-4k) · [Português (Brasil)](https://pinsavepro.com/pt/hd-4k) · [हिन्दी](https://pinsavepro.com/hi/hd-4k) · [Bahasa Indonesia](https://pinsavepro.com/id/hd-4k) · [Русский](https://pinsavepro.com/ru/hd-4k)
 
-- High-quality downloads
-- HD support
-- Original image quality
-- Fast processing
-- Browser based
+Choose the highest suitable resolution from the detected MP4 files. HD (720p), Full HD (1080p) and 4K UHD (3840 × 2160) are available only when suitable files are found. Portrait dimensions may be reversed. Labels are indicative; verify actual frame dimensions when available. PinSavePro does not upscale or promise the creator's original file. File size depends on duration, bitrate, codec and compression.
 
-## Download Steps
-
-1. Copy the Pinterest URL.
-2. Paste it into PinSavePro.
-3. Generate the download link.
-4. Download the highest available quality.
-
-## Supported Formats
-
-- MP4
-- JPG
-- PNG
-- GIF
-
-## Important
-
-PinSavePro does not artificially upscale media. Download quality depends on the original Pinterest file.
+[All website pages by language](languages.md) · [Troubleshooting](troubleshooting.md)

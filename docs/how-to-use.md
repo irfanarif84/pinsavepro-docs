@@ -1,27 +1,16 @@
-# How to Use PinSavePro
+# How to use PinSavePro
 
-Using PinSavePro is simple.
+1. Open an individual public Pinterest pin and copy its link.
+2. Choose your [language and tool](languages.md).
+3. Paste the link and select Download.
+4. Save a detected available file.
 
-## Step 1
+## Copy a Pinterest link
 
-Copy the Pinterest URL.
+[English](https://pinsavepro.com/copy-pinterest-link) · [Español](https://pinsavepro.com/es/copy-pinterest-link) · [Português (Brasil)](https://pinsavepro.com/pt/copy-pinterest-link) · [हिन्दी](https://pinsavepro.com/hi/copy-pinterest-link) · [Bahasa Indonesia](https://pinsavepro.com/id/copy-pinterest-link) · [Русский](https://pinsavepro.com/ru/copy-pinterest-link)
 
-## Step 2
+## Saving files
 
-Open PinSavePro.
+On iPhone or iPad, check Files and Downloads; use the share menu to save compatible media to Photos. On Android or desktop, check the browser's Downloads location. Exact menu labels vary.
 
-https://pinsavepro.com
-
-## Step 3
-
-Paste the URL.
-
-## Step 4
-
-Click Download.
-
-## Step 5
-
-Save your file.
-
-No registration or software installation is required.
+[Download troubleshooting](https://pinsavepro.com/pinterest-download-not-working) · [Supported devices](supported-devices.md)
