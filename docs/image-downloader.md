@@ -1,39 +1,9 @@
 # Pinterest Image Downloader
 
-PinSavePro allows you to download Pinterest images in their original quality.
+## Open the tool
 
-## Features
+[English](https://pinsavepro.com/image-downloader) · [Español](https://pinsavepro.com/es/image-downloader) · [Português (Brasil)](https://pinsavepro.com/pt/image-downloader) · [हिन्दी](https://pinsavepro.com/hi/image-downloader) · [Bahasa Indonesia](https://pinsavepro.com/id/image-downloader) · [Русский](https://pinsavepro.com/ru/image-downloader)
 
-- Original image quality
-- Fast download speed
-- No account required
-- Works on desktop and mobile
-- Free to use
+Copy the public image **pin page URL**, not the direct image file URL. Paste it into the tool and save an available image. JPG, PNG or WebP may be returned depending on the source. The largest detected version is not necessarily the creator's original file. No upscaling is promised.
 
-## How to Download Pinterest Images
-
-1. Open Pinterest.
-2. Copy the image URL.
-3. Visit https://pinsavepro.com
-4. Paste the URL.
-5. Click Download.
-6. Save the image.
-
-## Supported Formats
-
-- JPG
-- PNG
-- WEBP (when available)
-
-## Compatibility
-
-- Windows
-- macOS
-- Linux
-- Android
-- iPhone
-
-## Related
-
-- Pinterest Video Downloader
-- Pinterest GIF Downloader
+[All website pages by language](languages.md) · [Troubleshooting](troubleshooting.md)

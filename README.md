@@ -1,127 +1,58 @@
 # PinSavePro Documentation
 
-> Official public documentation for **PinSavePro**, a free browser-based Pinterest downloader.
+Official public documentation for **PinSavePro**, a free browser-based downloader for supported public Pinterest pins.
 
-🌐 **Website:** https://pinsavepro.com
+**Website:** [pinsavepro.com](https://pinsavepro.com/)
 
----
+## Choose your language
 
-## About
+- [English](https://pinsavepro.com/)
+- [Español](https://pinsavepro.com/es)
+- [Português (Brasil)](https://pinsavepro.com/pt)
+- [हिन्दी](https://pinsavepro.com/hi)
+- [Bahasa Indonesia](https://pinsavepro.com/id)
+- [Русский](https://pinsavepro.com/ru)
 
-PinSavePro is a free online tool that allows users to download publicly available Pinterest videos, images, GIFs, Idea Pins, and other supported media directly from a Pinterest URL.
+See the [complete website page directory](docs/languages.md) for available tools, guides and policies by language.
 
-No software installation, browser extension, or account registration is required.
+## What PinSavePro does
 
----
-
-## Features
-
-- Pinterest Video Downloader
-- Pinterest Image Downloader
-- Pinterest GIF Downloader
-- Pinterest Idea Pin Downloader
-- Pinterest Story Downloader
-- HD & 4K Downloads (when available)
-- Browser-Based
-- Fast Processing
-- Mobile Friendly
-- No Registration Required
-- Secure HTTPS Connection
-
----
+- Saves available video, image and animation files from individual public Pinterest pins.
+- Supports MP4 video and available image formats, with HD and 4K video only when a suitable downloadable file is found.
+- Works in a browser without an installer, browser extension or account registration.
+- Does not upscale media or guarantee the creator's original file, every media variant or all slides in a pin.
 
 ## Documentation
 
 | Guide | Document |
-|-------|----------|
-| Main Documentation | `/docs/index.md` |
-| Features | `/docs/FEATURES.md` |
-| Video Downloader | `/docs/video-downloader.md` |
-| Image Downloader | `/docs/image-downloader.md` |
-| GIF Downloader | `/docs/gif-downloader.md` |
-| Idea Pin Downloader | `/docs/idea-pin-downloader.md` |
-| HD / 4K Guide | `/docs/hd-4k.md` |
-| How to Use | `/docs/how-to-use.md` |
-| FAQ | `/docs/FAQ.md` |
-| Supported Browsers | `/docs/supported-browsers.md` |
-| Supported Devices | `/docs/supported-devices.md` |
-| Troubleshooting | `/docs/troubleshooting.md` |
-| Privacy | `/docs/privacy.md` |
-| Terms | `/docs/terms.md` |
-| Roadmap | `/docs/roadmap.md` |
-| Changelog | `/docs/changelog.md` |
+|---|---|
+| Main documentation | [Read](docs/index.md) |
+| Features | [Read](docs/FEATURES.md) |
+| Video downloader | [Read](docs/video-downloader.md) |
+| Image downloader | [Read](docs/image-downloader.md) |
+| GIF downloader | [Read](docs/gif-downloader.md) |
+| Idea Pin downloader | [Read](docs/idea-pin-downloader.md) |
+| HD / 4K video | [Read](docs/hd-4k.md) |
+| How to use | [Read](docs/how-to-use.md) |
+| FAQ | [Read](docs/FAQ.md) |
+| Supported browsers | [Read](docs/supported-browsers.md) |
+| Supported devices | [Read](docs/supported-devices.md) |
+| Troubleshooting | [Read](docs/troubleshooting.md) |
+| Privacy | [Read](docs/privacy.md) |
+| Terms | [Read](docs/terms.md) |
+| Roadmap | [Read](docs/roadmap.md) |
+| Changelog | [Read](docs/changelog.md) |
 
----
+## How to use
 
-## Official Tool Pages
+1. Copy the URL of a public Pinterest pin.
+2. Open the appropriate tool, paste the URL and select Download.
+3. Choose an available file and save it to your device.
 
-- Pinterest Downloader → https://pinsavepro.com/
-- Video Downloader → https://pinsavepro.com/en/video-downloader
-- Image Downloader → https://pinsavepro.com/image-downloader
-- GIF Downloader → https://pinsavepro.com/gif-downloader
-- Idea Pin Downloader → https://pinsavepro.com/idea-pin-downloader
-- HD / 4K Downloader → https://pinsavepro.com/hd-4k
+## Responsible use and support
 
----
+PinSavePro is independent of Pinterest, Inc. Download only content you have permission or a lawful right to use. Public availability does not imply permission to republish.
 
-## Supported Platforms
+See the [privacy policy](https://pinsavepro.com/privacy), [terms](https://pinsavepro.com/terms), [copyright policy](https://pinsavepro.com/dmca) and [support guide](SUPPORT.md).
 
-- Windows
-- macOS
-- Linux
-- Android
-- iPhone
-- iPad
-
----
-
-## Supported Browsers
-
-- Google Chrome
-- Microsoft Edge
-- Mozilla Firefox
-- Safari
-- Opera
-- Brave
-
----
-
-## How It Works
-
-1. Copy a public Pinterest URL.
-2. Visit **https://pinsavepro.com**.
-3. Paste the URL into the downloader.
-4. Click **Download**.
-5. Save the available media.
-
----
-
-## Privacy & Security
-
-- No account required
-- No browser extension required
-- HTTPS encrypted
-- Browser-based processing
-- No software installation
-
----
-
-## Responsible Use
-
-PinSavePro is intended for downloading publicly available Pinterest content.
-
-Users are responsible for ensuring they have the necessary rights or permissions to download and use any content. Please comply with Pinterest's Terms of Service and applicable copyright laws.
-
-PinSavePro does not host or own Pinterest content.
-
----
-
-## Repository
-
-This repository contains public documentation only.
-
-The production source code is maintained in a private repository.
-
----
-
-© PinSavePro
+This repository contains public documentation only, not production source code.

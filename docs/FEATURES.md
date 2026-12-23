@@ -1,35 +1,14 @@
 # Features
 
-## Pinterest Video Downloader
+| Tool | What it does |
+|---|---|
+| [Video](video-downloader.md) | Saves detected downloadable MP4 files. |
+| [Image](image-downloader.md) | Saves available image files, including JPG, PNG or WebP where provided. |
+| [GIF](gif-downloader.md) | Saves animated media in the available GIF or MP4 format. |
+| [HD / 4K](hd-4k.md) | Offers detected video quality variants without upscaling. |
+| [Idea Pin](idea-pin-downloader.md) | Saves supported exposed media; not necessarily every slide. |
+| Reels and Story | Dedicated tools are available in selected languages; see the directory. |
 
-Download Pinterest videos in HD quality.
+PinSavePro works in a browser without registration or installation. Temporary request limits or media availability can affect downloads. It does not download entire boards or private/deleted pins.
 
----
-
-## Pinterest Image Downloader
-
-Save original Pinterest images.
-
----
-
-## Pinterest GIF Downloader
-
-Download animated GIFs.
-
----
-
-## Unlimited Downloads
-
-No daily limits.
-
----
-
-## Browser Based
-
-No software installation.
-
----
-
-## Mobile Friendly
-
-Works on Android, iPhone and Desktop.
+[Tools by language](languages.md) · [How to use](how-to-use.md)

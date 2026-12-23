@@ -1,97 +1,31 @@
 # PinSavePro Documentation
 
-Welcome to the official public documentation for **PinSavePro**, a free browser-based Pinterest downloader that allows users to download Pinterest videos, images, GIFs, and Idea Pins quickly and securely.
+PinSavePro is a free online downloader for supported public Pinterest pins. No account or installation is required.
 
-🌐 **Official Website:** https://pinsavepro.com/
+## Website and languages
 
----
+[English](https://pinsavepro.com/) · [Español](https://pinsavepro.com/es) · [Português (Brasil)](https://pinsavepro.com/pt) · [हिन्दी](https://pinsavepro.com/hi) · [Bahasa Indonesia](https://pinsavepro.com/id) · [Русский](https://pinsavepro.com/ru)
 
-## Features
+[Complete website page directory](languages.md) — tools, guides, support and legal pages by language.
 
-- Pinterest Video Downloader
-- Pinterest Image Downloader
-- Pinterest GIF Downloader
-- Pinterest Idea Pin Downloader
-- HD Quality Downloads
-- Browser-Based Tool
-- No Registration Required
-- No Software Installation
-- Mobile & Desktop Support
-- Fast and Secure Downloads
+## Guides
 
----
-
-## Documentation
-
-- [Video Downloader Guide](video-downloader.md)
-- [Image Downloader Guide](image-downloader.md)
-- [GIF Downloader Guide](gif-downloader.md)
-- [Idea Pin Downloader Guide](idea-pin-downloader.md)
-- [HD / 4K Downloader Guide](hd-4k.md)
-- [How to Use PinSavePro](how-to-use.md)
+- [Video](video-downloader.md)
+- [Images](image-downloader.md)
+- [GIFs](gif-downloader.md)
+- [Idea Pins](idea-pin-downloader.md)
+- [HD / 4K video](hd-4k.md)
+- [How to use](how-to-use.md)
 - [Features](FEATURES.md)
-- [Frequently Asked Questions](FAQ.md)
-- [Supported Browsers](supported-browsers.md)
-- [Supported Devices](supported-devices.md)
+- [Frequently asked questions](FAQ.md)
+- [Supported browsers](supported-browsers.md)
+- [Supported devices](supported-devices.md)
 - [Troubleshooting](troubleshooting.md)
 - [Privacy](privacy.md)
-- [Terms of Use](terms.md)
+- [Terms](terms.md)
 - [Roadmap](roadmap.md)
 - [Changelog](changelog.md)
 
----
+## Important limitations
 
-## Official Tool Pages
-
-| Tool | Link |
-|------|------|
-| Pinterest Downloader | https://pinsavepro.com/ |
-| Video Downloader | https://pinsavepro.com/en/video-downloader |
-| Image Downloader | https://pinsavepro.com/image-downloader |
-| GIF Downloader | https://pinsavepro.com/gif-downloader |
-| Idea Pin Downloader | https://pinsavepro.com/idea-pin-downloader |
-| HD / 4K Downloader | https://pinsavepro.com/hd-4k |
-
----
-
-## Supported Platforms
-
-PinSavePro works on:
-
-- Windows
-- macOS
-- Linux
-- Android
-- iPhone
-- iPad
-
----
-
-## Supported Browsers
-
-- Google Chrome
-- Microsoft Edge
-- Mozilla Firefox
-- Safari
-- Opera
-- Brave
-
----
-
-## Privacy & Security
-
-- HTTPS Secure
-- No Registration Required
-- No Browser Extension Required
-- No Software Installation
-- No Personal Data Required for Downloads
-
----
-
-## Disclaimer
-
-PinSavePro does not host Pinterest content. Users are responsible for ensuring they have the necessary rights to download and use any content. Please respect Pinterest's Terms of Service and applicable copyright laws.
-
----
-
-© PinSavePro • Official Documentation
+Only supported public pins and detected downloadable files are eligible. Private or deleted pins, entire boards and unavailable versions are not supported. Media quality depends on the file Pinterest makes available. See [Features](FEATURES.md) for details.

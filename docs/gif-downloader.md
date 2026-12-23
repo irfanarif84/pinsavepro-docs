@@ -1,24 +1,9 @@
 # Pinterest GIF Downloader
 
-Download animated GIFs from Pinterest with a single click.
+## Open the tool
 
-## Features
+[English](https://pinsavepro.com/gif-downloader) · [Español](https://pinsavepro.com/es/gif-downloader) · [Português (Brasil)](https://pinsavepro.com/pt/gif-downloader) · [हिन्दी](https://pinsavepro.com/hi/gif-downloader) · [Bahasa Indonesia](https://pinsavepro.com/id/gif-downloader)
 
-- High-quality GIF downloads
-- No software installation
-- No registration required
-- Unlimited downloads
+Copy the public animated pin URL and paste it into the tool. Save the available file: Pinterest may supply animation as GIF or MP4. A GIF conversion is not guaranteed. Dedicated GIF pages are listed only for the languages shown above.
 
-## Steps
-
-1. Copy a Pinterest GIF link.
-2. Paste it into PinSavePro.
-3. Generate the download link.
-4. Download the GIF.
-
-## Supported Devices
-
-- Android
-- iPhone
-- Windows
-- macOS
+[All website pages by language](languages.md) · [Troubleshooting](troubleshooting.md)

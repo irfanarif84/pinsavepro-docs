@@ -1,21 +1,9 @@
 # Troubleshooting
 
-## Download Button Not Working
+- **Invalid link:** copy the URL of an individual public pin, not a board, profile or search result.
+- **Download unavailable:** the pin may be private, deleted or may not expose a supported downloadable file.
+- **Quality unavailable:** choose a detected version; higher quality is not guaranteed.
+- **Mobile download:** try Safari or Chrome and check the browser's Downloads location.
+- **Temporary failure:** retry later; request limits may apply.
 
-Refresh the page and try again.
-
-## Invalid Pinterest URL
-
-Ensure you copied the complete Pinterest link.
-
-## Slow Download
-
-Check your internet connection.
-
-## Unsupported Link
-
-Only public Pinterest URLs are supported.
-
-## Mobile Issues
-
-Use the latest version of your mobile browser.
+[Copy-link instructions and tools by language](languages.md) · [Contact support](../SUPPORT.md)

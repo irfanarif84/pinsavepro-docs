@@ -1,31 +1,9 @@
 # Pinterest Idea Pin Downloader
 
-PinSavePro allows you to download publicly available Pinterest Idea Pins quickly and securely.
+## Open the tool
 
-## Features
+[English](https://pinsavepro.com/idea-pin-downloader) · [Español](https://pinsavepro.com/es/idea-pin-downloader) · [Português (Brasil)](https://pinsavepro.com/pt/idea-pin-downloader) · [हिन्दी](https://pinsavepro.com/hi/idea-pin-downloader) · [Bahasa Indonesia](https://pinsavepro.com/id/idea-pin-downloader)
 
-- Fast downloads
-- No registration
-- Browser based
-- Works on desktop and mobile
+Copy the public Idea Pin URL, paste it into the tool and save the media offered. Available files depend on the pin; downloading every slide or a whole collection is not guaranteed.
 
-## How to Use
-
-1. Open Pinterest.
-2. Copy the Idea Pin URL.
-3. Visit https://pinsavepro.com
-4. Paste the URL.
-5. Click Download.
-6. Save the file.
-
-## Supported Devices
-
-- Windows
-- macOS
-- Linux
-- Android
-- iPhone
-
-## Notes
-
-Only publicly accessible Pinterest Idea Pins are supported.
+[All website pages by language](languages.md) · [Troubleshooting](troubleshooting.md)
