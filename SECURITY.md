@@ -10,13 +10,8 @@ Do not create a public GitHub issue for security-related problems.
 
 ## Contact
 
-Website
-
-https://pinsavepro.com
-
-Support
-
-https://pinsavepro.com/contact
+- Website: [pinsavepro.com](https://pinsavepro.com/)
+- Report privately: [contact PinSavePro](https://pinsavepro.com/contact)
 
 ## What to Include
 

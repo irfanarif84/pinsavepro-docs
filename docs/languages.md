@@ -1,32 +1,184 @@
-# Website pages by language
+# PinSavePro website pages by language
 
-Choose the appropriate language and tool. A dash means that a dedicated page is not listed for that language; use the language homepage instead. The directory lists configured canonical destinations; availability may depend on the current website release.
+PinSavePro is available in six languages. Choose a language to see its tools, guides and policies.
 
-| Page | English | Español | Português (Brasil) | हिन्दी | Bahasa Indonesia | Русский |
-|---|---|---|---|---|---|---|
-| Pinterest downloader | [Open](https://pinsavepro.com/) | [Open](https://pinsavepro.com/es) | [Open](https://pinsavepro.com/pt) | [Open](https://pinsavepro.com/hi) | [Open](https://pinsavepro.com/id) | [Open](https://pinsavepro.com/ru) |
-| Video downloader | [Open](https://pinsavepro.com/en/video-downloader) | [Open](https://pinsavepro.com/es/video-downloader) | [Open](https://pinsavepro.com/pt/video-downloader) | [Open](https://pinsavepro.com/hi/video-downloader) | [Open](https://pinsavepro.com/id/video-downloader) | [Open](https://pinsavepro.com/ru/video-downloader) |
-| Image downloader | [Open](https://pinsavepro.com/image-downloader) | [Open](https://pinsavepro.com/es/image-downloader) | [Open](https://pinsavepro.com/pt/image-downloader) | [Open](https://pinsavepro.com/hi/image-downloader) | [Open](https://pinsavepro.com/id/image-downloader) | [Open](https://pinsavepro.com/ru/image-downloader) |
-| GIF downloader | [Open](https://pinsavepro.com/gif-downloader) | [Open](https://pinsavepro.com/es/gif-downloader) | [Open](https://pinsavepro.com/pt/gif-downloader) | [Open](https://pinsavepro.com/hi/gif-downloader) | [Open](https://pinsavepro.com/id/gif-downloader) | — |
-| Reels downloader | [Open](https://pinsavepro.com/reels-downloader) | [Open](https://pinsavepro.com/es/reels-downloader) | [Open](https://pinsavepro.com/pt/reels-downloader) | [Open](https://pinsavepro.com/hi/reels-downloader) | [Open](https://pinsavepro.com/id/reels-downloader) | — |
-| Idea Pin downloader | [Open](https://pinsavepro.com/idea-pin-downloader) | [Open](https://pinsavepro.com/es/idea-pin-downloader) | [Open](https://pinsavepro.com/pt/idea-pin-downloader) | [Open](https://pinsavepro.com/hi/idea-pin-downloader) | [Open](https://pinsavepro.com/id/idea-pin-downloader) | — |
-| Story downloader | [Open](https://pinsavepro.com/story-downloader) | [Open](https://pinsavepro.com/es/story-downloader) | [Open](https://pinsavepro.com/pt/story-downloader) | [Open](https://pinsavepro.com/hi/story-downloader) | [Open](https://pinsavepro.com/id/story-downloader) | — |
-| HD / 4K video | [Open](https://pinsavepro.com/hd-4k) | [Open](https://pinsavepro.com/es/hd-4k) | [Open](https://pinsavepro.com/pt/hd-4k) | [Open](https://pinsavepro.com/hi/hd-4k) | [Open](https://pinsavepro.com/id/hd-4k) | [Open](https://pinsavepro.com/ru/hd-4k) |
-| Copy a Pinterest link | [Open](https://pinsavepro.com/copy-pinterest-link) | [Open](https://pinsavepro.com/es/copy-pinterest-link) | [Open](https://pinsavepro.com/pt/copy-pinterest-link) | [Open](https://pinsavepro.com/hi/copy-pinterest-link) | [Open](https://pinsavepro.com/id/copy-pinterest-link) | [Open](https://pinsavepro.com/ru/copy-pinterest-link) |
-| Download safety | [Open](https://pinsavepro.com/safe) | [Open](https://pinsavepro.com/es/safe) | [Open](https://pinsavepro.com/pt/safe) | [Open](https://pinsavepro.com/hi/safe) | [Open](https://pinsavepro.com/id/safe) | — |
-| About | [Open](https://pinsavepro.com/about) | [Open](https://pinsavepro.com/es/about) | [Open](https://pinsavepro.com/pt/about) | [Open](https://pinsavepro.com/hi/about) | [Open](https://pinsavepro.com/id/about) | — |
-| Contact | [Open](https://pinsavepro.com/contact) | [Open](https://pinsavepro.com/es/contact) | [Open](https://pinsavepro.com/pt/contact) | [Open](https://pinsavepro.com/hi/contact) | [Open](https://pinsavepro.com/id/contact) | [Open](https://pinsavepro.com/ru/contact) |
-| Disclaimer | [Open](https://pinsavepro.com/disclaimer) | [Open](https://pinsavepro.com/es/disclaimer) | [Open](https://pinsavepro.com/pt/disclaimer) | [Open](https://pinsavepro.com/hi/disclaimer) | [Open](https://pinsavepro.com/id/disclaimer) | [Open](https://pinsavepro.com/ru/disclaimer) |
-| Glossary | [Open](https://pinsavepro.com/glossary) | [Open](https://pinsavepro.com/es/glossary) | [Open](https://pinsavepro.com/pt/glossary) | [Open](https://pinsavepro.com/hi/glossary) | [Open](https://pinsavepro.com/id/glossary) | — |
-| Privacy | [Open](https://pinsavepro.com/privacy) | [Open](https://pinsavepro.com/es/privacy) | [Open](https://pinsavepro.com/pt/privacy) | [Open](https://pinsavepro.com/hi/privacy) | [Open](https://pinsavepro.com/id/privacy) | [Open](https://pinsavepro.com/ru/privacy) |
-| Copyright / DMCA | [Open](https://pinsavepro.com/dmca) | [Open](https://pinsavepro.com/es/dmca) | [Open](https://pinsavepro.com/pt/dmca) | [Open](https://pinsavepro.com/hi/dmca) | [Open](https://pinsavepro.com/id/dmca) | [Open](https://pinsavepro.com/ru/dmca) |
-| Cookies | [Open](https://pinsavepro.com/cookies) | [Open](https://pinsavepro.com/es/cookies) | [Open](https://pinsavepro.com/pt/cookies) | [Open](https://pinsavepro.com/hi/cookies) | [Open](https://pinsavepro.com/id/cookies) | [Open](https://pinsavepro.com/ru/cookies) |
+[English](#english) · [Español](#español) · [Português (Brasil)](#português-brasil) · [हिन्दी](#हिन्दी) · [Bahasa Indonesia](#bahasa-indonesia) · [Русский](#русский)
 
-## Additional English pages
+## English
 
-- [Download troubleshooting](https://pinsavepro.com/pinterest-download-not-working)
-- [Video thumbnail downloader](https://pinsavepro.com/pinterest-thumbnail-downloader)
-- [Download guide](https://pinsavepro.com/how-to-download-from-pinterest)
+**Tools**
+
+- [Pinterest downloader](https://pinsavepro.com/)
+- [Pinterest video downloader](https://pinsavepro.com/en/video-downloader)
+- [Pinterest image downloader](https://pinsavepro.com/image-downloader)
+- [Pinterest GIF downloader](https://pinsavepro.com/gif-downloader)
+- [Pinterest Reels downloader](https://pinsavepro.com/reels-downloader)
+- [Pinterest Idea Pin downloader](https://pinsavepro.com/idea-pin-downloader)
+- [Pinterest Story Pin downloader](https://pinsavepro.com/story-downloader)
+- [Pinterest video in HD and 4K](https://pinsavepro.com/hd-4k)
+- [Pinterest thumbnail downloader](https://pinsavepro.com/pinterest-thumbnail-downloader)
+
+**Guides**
+
+- [How to copy a Pinterest link](https://pinsavepro.com/copy-pinterest-link)
+- [Pinterest glossary](https://pinsavepro.com/glossary)
+- [Pinterest download not working](https://pinsavepro.com/pinterest-download-not-working)
+- [How to download from Pinterest](https://pinsavepro.com/how-to-download-from-pinterest)
+
+**Company and legal**
+
+- [About PinSavePro](https://pinsavepro.com/about)
+- [Is PinSavePro safe?](https://pinsavepro.com/safe)
+- [Contact](https://pinsavepro.com/contact)
+- [Privacy policy](https://pinsavepro.com/privacy)
+- [Cookie policy](https://pinsavepro.com/cookies)
+- [Copyright and DMCA](https://pinsavepro.com/dmca)
+- [Disclaimer](https://pinsavepro.com/disclaimer)
 - [Terms of service](https://pinsavepro.com/terms)
 
-[Documentation index](index.md) · [Official website](https://pinsavepro.com/)
+## Español
+
+**Tools**
+
+- [Descargar de Pinterest](https://pinsavepro.com/es)
+- [Descargar vídeos de Pinterest](https://pinsavepro.com/es/video-downloader)
+- [Descargar imágenes de Pinterest](https://pinsavepro.com/es/image-downloader)
+- [Descargar GIF de Pinterest](https://pinsavepro.com/es/gif-downloader)
+- [Descargar Reels de Pinterest](https://pinsavepro.com/es/reels-downloader)
+- [Descargar Idea Pins de Pinterest](https://pinsavepro.com/es/idea-pin-downloader)
+- [Descargar story pins de Pinterest](https://pinsavepro.com/es/story-downloader)
+- [Descargar vídeos de Pinterest en HD y 4K](https://pinsavepro.com/es/hd-4k)
+
+**Guides**
+
+- [Cómo copiar el enlace de Pinterest](https://pinsavepro.com/es/copy-pinterest-link)
+- [Glosario de Pinterest](https://pinsavepro.com/es/glossary)
+
+**Company and legal**
+
+- [Acerca de PinSavePro](https://pinsavepro.com/es/about)
+- [¿Es seguro PinSavePro?](https://pinsavepro.com/es/safe)
+- [Contacto](https://pinsavepro.com/es/contact)
+- [Política de privacidad](https://pinsavepro.com/es/privacy)
+- [Política de cookies](https://pinsavepro.com/es/cookies)
+- [Derechos de autor y DMCA](https://pinsavepro.com/es/dmca)
+- [Aviso legal](https://pinsavepro.com/es/disclaimer)
+
+The [terms of service](https://pinsavepro.com/terms) are in English.
+
+## Português (Brasil)
+
+**Tools**
+
+- [Baixar do Pinterest](https://pinsavepro.com/pt)
+- [Baixar vídeos do Pinterest](https://pinsavepro.com/pt/video-downloader)
+- [Baixar imagens do Pinterest](https://pinsavepro.com/pt/image-downloader)
+- [Baixar GIF do Pinterest](https://pinsavepro.com/pt/gif-downloader)
+- [Baixar Reels do Pinterest](https://pinsavepro.com/pt/reels-downloader)
+- [Baixar Idea Pins do Pinterest](https://pinsavepro.com/pt/idea-pin-downloader)
+- [Baixar story pins do Pinterest](https://pinsavepro.com/pt/story-downloader)
+- [Baixar vídeos do Pinterest em HD e 4K](https://pinsavepro.com/pt/hd-4k)
+
+**Guides**
+
+- [Como copiar o link de um pin](https://pinsavepro.com/pt/copy-pinterest-link)
+- [Glossário do Pinterest](https://pinsavepro.com/pt/glossary)
+
+**Company and legal**
+
+- [Sobre o PinSavePro](https://pinsavepro.com/pt/about)
+- [O PinSavePro é seguro?](https://pinsavepro.com/pt/safe)
+- [Contato](https://pinsavepro.com/pt/contact)
+- [Política de privacidade](https://pinsavepro.com/pt/privacy)
+- [Política de cookies](https://pinsavepro.com/pt/cookies)
+- [Direitos autorais e DMCA](https://pinsavepro.com/pt/dmca)
+- [Aviso legal](https://pinsavepro.com/pt/disclaimer)
+
+The [terms of service](https://pinsavepro.com/terms) are in English.
+
+## हिन्दी
+
+**Tools**
+
+- [Pinterest डाउनलोडर](https://pinsavepro.com/hi)
+- [Pinterest वीडियो डाउनलोडर](https://pinsavepro.com/hi/video-downloader)
+- [Pinterest फ़ोटो डाउनलोडर](https://pinsavepro.com/hi/image-downloader)
+- [Pinterest GIF डाउनलोडर](https://pinsavepro.com/hi/gif-downloader)
+- [Pinterest Reels डाउनलोडर](https://pinsavepro.com/hi/reels-downloader)
+- [Pinterest Idea Pin डाउनलोडर](https://pinsavepro.com/hi/idea-pin-downloader)
+- [Pinterest Story Pin डाउनलोडर](https://pinsavepro.com/hi/story-downloader)
+- [Pinterest HD वीडियो डाउनलोडर (4K तक)](https://pinsavepro.com/hi/hd-4k)
+
+**Guides**
+
+- [Pinterest लिंक कैसे कॉपी करें](https://pinsavepro.com/hi/copy-pinterest-link)
+- [Pinterest शब्दकोश](https://pinsavepro.com/hi/glossary)
+
+**Company and legal**
+
+- [PinSavePro के बारे में](https://pinsavepro.com/hi/about)
+- [क्या PinSavePro सुरक्षित है?](https://pinsavepro.com/hi/safe)
+- [संपर्क](https://pinsavepro.com/hi/contact)
+- [गोपनीयता नीति](https://pinsavepro.com/hi/privacy)
+- [कुकी नीति](https://pinsavepro.com/hi/cookies)
+- [कॉपीराइट और DMCA](https://pinsavepro.com/hi/dmca)
+- [अस्वीकरण](https://pinsavepro.com/hi/disclaimer)
+
+The [terms of service](https://pinsavepro.com/terms) are in English.
+
+## Bahasa Indonesia
+
+**Tools**
+
+- [Download Pinterest](https://pinsavepro.com/id)
+- [Download Video Pinterest](https://pinsavepro.com/id/video-downloader)
+- [Download Foto Pinterest](https://pinsavepro.com/id/image-downloader)
+- [Download GIF Pinterest](https://pinsavepro.com/id/gif-downloader)
+- [Download Reels Pinterest](https://pinsavepro.com/id/reels-downloader)
+- [Download Idea Pin Pinterest](https://pinsavepro.com/id/idea-pin-downloader)
+- [Download Story Pin Pinterest](https://pinsavepro.com/id/story-downloader)
+- [Download Video Pinterest HD & 4K](https://pinsavepro.com/id/hd-4k)
+
+**Guides**
+
+- [Cara menyalin link Pinterest](https://pinsavepro.com/id/copy-pinterest-link)
+- [Glosarium Pinterest](https://pinsavepro.com/id/glossary)
+
+**Company and legal**
+
+- [Tentang PinSavePro](https://pinsavepro.com/id/about)
+- [Apakah PinSavePro aman?](https://pinsavepro.com/id/safe)
+- [Kontak](https://pinsavepro.com/id/contact)
+- [Kebijakan privasi](https://pinsavepro.com/id/privacy)
+- [Kebijakan cookie](https://pinsavepro.com/id/cookies)
+- [Hak cipta dan DMCA](https://pinsavepro.com/id/dmca)
+- [Penafian](https://pinsavepro.com/id/disclaimer)
+
+The [terms of service](https://pinsavepro.com/terms) are in English.
+
+## Русский
+
+**Tools**
+
+- [Скачать с Пинтерест](https://pinsavepro.com/ru)
+- [Скачать видео с Пинтерест](https://pinsavepro.com/ru/video-downloader)
+- [Скачать фото с Пинтерест](https://pinsavepro.com/ru/image-downloader)
+- [Скачать видео в 4К и HD с Пинтерест](https://pinsavepro.com/ru/hd-4k)
+
+**Guides**
+
+- [Как скопировать ссылку в Пинтерест](https://pinsavepro.com/ru/copy-pinterest-link)
+
+**Company and legal**
+
+- [Контакты](https://pinsavepro.com/ru/contact)
+- [Политика конфиденциальности](https://pinsavepro.com/ru/privacy)
+- [Политика cookie](https://pinsavepro.com/ru/cookies)
+- [Авторские права и DMCA](https://pinsavepro.com/ru/dmca)
+- [Отказ от ответственности](https://pinsavepro.com/ru/disclaimer)
+
+GIF, Reels, Idea Pin and Story Pin pages are not available in Russian. Use the English tools for those formats.
+
+The [terms of service](https://pinsavepro.com/terms) are in English.
+
+[Documentation index](index.md) · [PinSavePro website](https://pinsavepro.com/)

@@ -1,12 +1,11 @@
-# Supported Browsers
+# Supported browsers
 
-PinSavePro supports:
+PinSavePro runs in the browser, with nothing to install.
 
-- Google Chrome
-- Microsoft Edge
-- Mozilla Firefox
-- Safari
-- Opera
-- Brave
+- **iPhone and iPad:** Safari
+- **Android:** Google Chrome or Samsung Internet
+- **Windows, macOS and Linux:** Google Chrome, Microsoft Edge, Mozilla Firefox, Safari (macOS), Opera or Brave
 
-Always use the latest browser version for the best experience.
+Use an up-to-date version of your browser.
+
+[Supported devices](supported-devices.md) · [Troubleshooting](troubleshooting.md) · [Pinterest downloader](https://pinsavepro.com/)

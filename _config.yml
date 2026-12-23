@@ -1,0 +1,84 @@
+title: PinSavePro Docs
+description: Official guides for PinSavePro, a free browser-based downloader for public Pinterest videos, images and GIFs.
+
+plugins:
+  - jekyll-sitemap
+
+# Page descriptions live here so the Markdown files stay clean on GitHub.
+defaults:
+  - scope:
+      path: "docs/index.md"
+    values:
+      description: "All PinSavePro guides in one place: video, image, GIF, Idea Pin and HD downloads, plus help, privacy and terms."
+  - scope:
+      path: "docs/languages.md"
+    values:
+      description: "PinSavePro tools, guides and policies in English, Spanish, Portuguese, Hindi, Indonesian and Russian."
+  - scope:
+      path: "docs/video-downloader.md"
+    values:
+      description: "How to save a public Pinterest video as MP4 with PinSavePro, with links to the tool in six languages."
+  - scope:
+      path: "docs/image-downloader.md"
+    values:
+      description: "How to save a Pinterest image as JPG, PNG or WebP with PinSavePro, using the link of a public pin."
+  - scope:
+      path: "docs/gif-downloader.md"
+    values:
+      description: "How to save an animated Pinterest pin with PinSavePro, and why some GIF pins arrive as MP4."
+  - scope:
+      path: "docs/idea-pin-downloader.md"
+    values:
+      description: "How to save available media from a public Pinterest Idea Pin, and what may not be included."
+  - scope:
+      path: "docs/hd-4k.md"
+    values:
+      description: "When 720p, 1080p and 4K Pinterest videos are available in PinSavePro, and what limits the quality."
+  - scope:
+      path: "docs/how-to-use.md"
+    values:
+      description: "Copy a Pinterest pin link, paste it into PinSavePro and save the file on iPhone, Android or desktop."
+  - scope:
+      path: "docs/FEATURES.md"
+    values:
+      description: "What each PinSavePro tool does: video, image, GIF, Reels, Idea Pin, Story Pin and HD or 4K downloads."
+  - scope:
+      path: "docs/FAQ.md"
+    values:
+      description: "Short answers about PinSavePro: price, mobile use, limits, 4K quality, data and languages."
+  - scope:
+      path: "docs/supported-browsers.md"
+    values:
+      description: "Browsers that work with PinSavePro on iPhone, Android, Windows, macOS and Linux."
+  - scope:
+      path: "docs/supported-devices.md"
+    values:
+      description: "Phones, tablets and computers that work with PinSavePro, and where each one saves files."
+  - scope:
+      path: "docs/troubleshooting.md"
+    values:
+      description: "Fixes for common PinSavePro problems: invalid links, unavailable downloads, quality and mobile saving."
+  - scope:
+      path: "docs/privacy.md"
+    values:
+      description: "Privacy and cookie policies for PinSavePro in six languages."
+  - scope:
+      path: "docs/terms.md"
+    values:
+      description: "Terms, copyright and disclaimer pages for PinSavePro in six languages."
+  - scope:
+      path: "docs/roadmap.md"
+    values:
+      description: "Where PinSavePro is heading: reliability, accessibility, mobile use and documentation."
+  - scope:
+      path: "docs/changelog.md"
+    values:
+      description: "Changes to the PinSavePro documentation."
+  - scope:
+      path: "SUPPORT.md"
+    values:
+      description: "How to contact PinSavePro support in six languages, with links to help pages."
+  - scope:
+      path: "SECURITY.md"
+    values:
+      description: "How to report a PinSavePro security issue privately."

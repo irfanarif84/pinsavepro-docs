@@ -4,14 +4,25 @@ Official public documentation for **PinSavePro**, a free browser-based downloade
 
 **Website:** [pinsavepro.com](https://pinsavepro.com/)
 
+## Pinterest tools
+
+- [Pinterest video downloader](https://pinsavepro.com/en/video-downloader)
+- [Pinterest image downloader](https://pinsavepro.com/image-downloader)
+- [Pinterest GIF downloader](https://pinsavepro.com/gif-downloader)
+- [Pinterest Reels downloader](https://pinsavepro.com/reels-downloader)
+- [Pinterest Idea Pin downloader](https://pinsavepro.com/idea-pin-downloader)
+- [Pinterest Story Pin downloader](https://pinsavepro.com/story-downloader)
+- [Pinterest video in HD and 4K](https://pinsavepro.com/hd-4k)
+- [Pinterest thumbnail downloader](https://pinsavepro.com/pinterest-thumbnail-downloader)
+
 ## Choose your language
 
-- [English](https://pinsavepro.com/)
-- [Español](https://pinsavepro.com/es)
-- [Português (Brasil)](https://pinsavepro.com/pt)
-- [हिन्दी](https://pinsavepro.com/hi)
-- [Bahasa Indonesia](https://pinsavepro.com/id)
-- [Русский](https://pinsavepro.com/ru)
+- English: [Pinterest downloader](https://pinsavepro.com/)
+- Español: [Descargar de Pinterest](https://pinsavepro.com/es)
+- Português (Brasil): [Baixar do Pinterest](https://pinsavepro.com/pt)
+- हिन्दी: [Pinterest डाउनलोडर](https://pinsavepro.com/hi)
+- Bahasa Indonesia: [Download Pinterest](https://pinsavepro.com/id)
+- Русский: [Скачать с Пинтерест](https://pinsavepro.com/ru)
 
 See the [complete website page directory](docs/languages.md) for available tools, guides and policies by language.
 
@@ -24,24 +35,23 @@ See the [complete website page directory](docs/languages.md) for available tools
 
 ## Documentation
 
-| Guide | Document |
-|---|---|
-| Main documentation | [Read](docs/index.md) |
-| Features | [Read](docs/FEATURES.md) |
-| Video downloader | [Read](docs/video-downloader.md) |
-| Image downloader | [Read](docs/image-downloader.md) |
-| GIF downloader | [Read](docs/gif-downloader.md) |
-| Idea Pin downloader | [Read](docs/idea-pin-downloader.md) |
-| HD / 4K video | [Read](docs/hd-4k.md) |
-| How to use | [Read](docs/how-to-use.md) |
-| FAQ | [Read](docs/FAQ.md) |
-| Supported browsers | [Read](docs/supported-browsers.md) |
-| Supported devices | [Read](docs/supported-devices.md) |
-| Troubleshooting | [Read](docs/troubleshooting.md) |
-| Privacy | [Read](docs/privacy.md) |
-| Terms | [Read](docs/terms.md) |
-| Roadmap | [Read](docs/roadmap.md) |
-| Changelog | [Read](docs/changelog.md) |
+- [Documentation index](docs/index.md)
+- [Website pages by language](docs/languages.md)
+- [Features](docs/FEATURES.md)
+- [Video downloader](docs/video-downloader.md)
+- [Image downloader](docs/image-downloader.md)
+- [GIF downloader](docs/gif-downloader.md)
+- [Idea Pin downloader](docs/idea-pin-downloader.md)
+- [HD / 4K video](docs/hd-4k.md)
+- [How to use](docs/how-to-use.md)
+- [FAQ](docs/FAQ.md)
+- [Supported browsers](docs/supported-browsers.md)
+- [Supported devices](docs/supported-devices.md)
+- [Troubleshooting](docs/troubleshooting.md)
+- [Privacy](docs/privacy.md)
+- [Terms](docs/terms.md)
+- [Roadmap](docs/roadmap.md)
+- [Changelog](docs/changelog.md)
 
 ## How to use
 
