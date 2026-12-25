@@ -1,5 +1,9 @@
 # PinSavePro changelog
 
+## Documentation update — 25 December 2026
+
+- Added two guides in Spanish: where saved videos go and how to fix failed downloads, and what can be saved from an Idea Pin.
+
 ## Documentation update — 23 December 2026
 
 - Added a website directory covering six languages, with tools, guides and policies listed under each one.
