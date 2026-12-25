@@ -39,6 +39,7 @@ See the [complete website page directory](docs/languages.md) for available tools
 - [Website pages by language](docs/languages.md)
 - [Features](docs/FEATURES.md)
 - [Video downloader](docs/video-downloader.md)
+- [Guías en español: videos](docs/es/guia-videos.md) · [Idea Pins](docs/es/guia-idea-pins.md)
 - [Image downloader](docs/image-downloader.md)
 - [GIF downloader](docs/gif-downloader.md)
 - [Idea Pin downloader](docs/idea-pin-downloader.md)

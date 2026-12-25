@@ -11,4 +11,4 @@
 
 Copy the public video pin URL, paste it into PinSavePro, select Download, then save a detected MP4 file. Audio is available only if the selected file includes it. Available quality varies by pin. See [HD / 4K video](hd-4k.md) for resolution details.
 
-[Panduan video dalam Bahasa Indonesia](id/panduan-video.md) · [All website pages by language](languages.md) · [Troubleshooting](troubleshooting.md)
+[Guía de videos en español](es/guia-videos.md) · [Panduan video dalam Bahasa Indonesia](id/panduan-video.md) · [All website pages by language](languages.md) · [Troubleshooting](troubleshooting.md)

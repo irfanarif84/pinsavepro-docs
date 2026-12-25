@@ -26,6 +26,14 @@ defaults:
     values:
       description: "Cara menyimpan video dari pin Pinterest publik di Android, iPhone dan laptop, plus solusi jika unduhan gagal."
   - scope:
+      path: "docs/es/guia-videos.md"
+    values:
+      description: "Dónde encontrar un video de Pinterest guardado en iPhone, Android o PC, y soluciones a cinco fallos frecuentes."
+  - scope:
+      path: "docs/es/guia-idea-pins.md"
+    values:
+      description: "Qué videos, imágenes, textos y sonido de un Idea Pin de Pinterest se pueden guardar, y qué queda fuera."
+  - scope:
       path: "docs/image-downloader.md"
     values:
       description: "How to save a Pinterest image as JPG, PNG or WebP with PinSavePro, using the link of a public pin."

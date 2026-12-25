@@ -53,6 +53,8 @@ PinSavePro is available in six languages. Choose a language to see its tools, gu
 
 - [Cómo copiar el enlace de Pinterest](https://pinsavepro.com/es/copy-pinterest-link)
 - [Glosario de Pinterest](https://pinsavepro.com/es/glossary)
+- [Dónde se guarda un video y qué hacer si falla](es/guia-videos.md)
+- [Qué archivos se pueden guardar de un Idea Pin](es/guia-idea-pins.md)
 
 **Company and legal**
 
