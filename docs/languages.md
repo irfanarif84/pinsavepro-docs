@@ -24,6 +24,7 @@ PinSavePro is available in six languages. Choose a language to see its tools, gu
 - [Pinterest glossary](https://pinsavepro.com/glossary)
 - [Pinterest download not working](https://pinsavepro.com/pinterest-download-not-working)
 - [How to download from Pinterest](https://pinsavepro.com/how-to-download-from-pinterest)
+- [Can this pin be downloaded? A two-minute check](pin-check.md)
 
 **Company and legal**
 
@@ -85,6 +86,7 @@ The [terms of service](https://pinsavepro.com/terms) are in English.
 
 - [Como copiar o link de um pin](https://pinsavepro.com/pt/copy-pinterest-link)
 - [Glossário do Pinterest](https://pinsavepro.com/pt/glossary)
+- [Onde fica o vídeo depois de baixar](pt/guia-videos.md)
 
 **Company and legal**
 
@@ -115,6 +117,7 @@ The [terms of service](https://pinsavepro.com/terms) are in English.
 
 - [Pinterest लिंक कैसे कॉपी करें](https://pinsavepro.com/hi/copy-pinterest-link)
 - [Pinterest शब्दकोश](https://pinsavepro.com/hi/glossary)
+- [सेव की गई फ़ोटो कहाँ मिलेगी](hi/photo-guide.md)
 
 **Company and legal**
 
@@ -171,6 +174,7 @@ The [terms of service](https://pinsavepro.com/terms) are in English.
 **Guides**
 
 - [Как скопировать ссылку в Пинтерест](https://pinsavepro.com/ru/copy-pinterest-link)
+- [Где найти видео после скачивания](ru/gde-video.md)
 
 **Company and legal**
 

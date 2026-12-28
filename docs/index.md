@@ -15,8 +15,8 @@ PinSavePro is a free online downloader for supported public Pinterest pins. No a
 
 ## Guides
 
-- [Video](video-downloader.md) · [Español](es/guia-videos.md) · [Bahasa Indonesia](id/panduan-video.md)
-- [Images](image-downloader.md)
+- [Video](video-downloader.md) · [Español](es/guia-videos.md) · [Bahasa Indonesia](id/panduan-video.md) · [Português](pt/guia-videos.md) · [Русский](ru/gde-video.md)
+- [Images](image-downloader.md) · [हिन्दी](hi/photo-guide.md)
 - [GIFs](gif-downloader.md)
 - [Idea Pins](idea-pin-downloader.md) · [Español](es/guia-idea-pins.md)
 - [HD / 4K video](hd-4k.md)
@@ -25,7 +25,7 @@ PinSavePro is a free online downloader for supported public Pinterest pins. No a
 - [Frequently asked questions](FAQ.md)
 - [Supported browsers](supported-browsers.md)
 - [Supported devices](supported-devices.md)
-- [Troubleshooting](troubleshooting.md)
+- [Troubleshooting](troubleshooting.md) · [Can this pin be downloaded?](pin-check.md)
 - [Privacy](privacy.md)
 - [Terms](terms.md)
 - [Roadmap](roadmap.md)

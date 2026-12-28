@@ -6,4 +6,4 @@
 - **Mobile download:** try Safari or Chrome and check the browser's Downloads location.
 - **Temporary failure:** retry later; request limits may apply.
 
-[Pinterest download not working](https://pinsavepro.com/pinterest-download-not-working) · [Tools by language](languages.md) · [Contact support](../SUPPORT.md)
+[Can this pin be downloaded? A two-minute check](pin-check.md) · [Pinterest download not working](https://pinsavepro.com/pinterest-download-not-working) · [Tools by language](languages.md) · [Contact support](../SUPPORT.md)
