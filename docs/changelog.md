@@ -4,6 +4,7 @@
 
 - Added a two-minute check that shows whether a pin can be downloaded.
 - Added guides in Portuguese, Hindi and Russian about where saved files go.
+- Added German: links to the German page and a guide to finding a saved file.
 
 ## Documentation update — 25 December 2026
 

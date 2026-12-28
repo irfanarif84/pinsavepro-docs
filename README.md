@@ -23,6 +23,7 @@ Official public documentation for **PinSavePro**, a free browser-based downloade
 - हिन्दी: [Pinterest डाउनलोडर](https://pinsavepro.com/hi)
 - Bahasa Indonesia: [Download Pinterest](https://pinsavepro.com/id)
 - Русский: [Скачать с Пинтерест](https://pinsavepro.com/ru)
+- Deutsch: [Pinterest Downloader für Videos, Bilder und GIFs](https://pinsavepro.com/de)
 
 See the [complete website page directory](docs/languages.md) for available tools, guides and policies by language.
 
@@ -49,7 +50,7 @@ See the [complete website page directory](docs/languages.md) for available tools
 - [Supported browsers](docs/supported-browsers.md)
 - [Supported devices](docs/supported-devices.md)
 - [Troubleshooting](docs/troubleshooting.md) · [Can this pin be downloaded?](docs/pin-check.md)
-- Guides: [Português](docs/pt/guia-videos.md) · [हिन्दी](docs/hi/photo-guide.md) · [Русский](docs/ru/gde-video.md)
+- Guides: [Português](docs/pt/guia-videos.md) · [हिन्दी](docs/hi/photo-guide.md) · [Русский](docs/ru/gde-video.md) · [Deutsch](docs/de/datei-finden.md)
 - [Privacy](docs/privacy.md)
 - [Terms](docs/terms.md)
 - [Roadmap](docs/roadmap.md)

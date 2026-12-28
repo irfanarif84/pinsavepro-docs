@@ -10,6 +10,7 @@ Read the [official terms of service](https://pinsavepro.com/terms). Users are re
 - हिन्दी: [कॉपीराइट और DMCA](https://pinsavepro.com/hi/dmca)
 - Bahasa Indonesia: [Hak cipta dan DMCA](https://pinsavepro.com/id/dmca)
 - Русский: [Авторские права и DMCA](https://pinsavepro.com/ru/dmca)
+- Deutsch: [Urheberrecht und DMCA](https://pinsavepro.com/de/dmca)
 
 ## Disclaimers
 
@@ -19,3 +20,4 @@ Read the [official terms of service](https://pinsavepro.com/terms). Users are re
 - हिन्दी: [अस्वीकरण](https://pinsavepro.com/hi/disclaimer)
 - Bahasa Indonesia: [Penafian](https://pinsavepro.com/id/disclaimer)
 - Русский: [Отказ от ответственности](https://pinsavepro.com/ru/disclaimer)
+- Deutsch: [Haftungsausschluss](https://pinsavepro.com/de/disclaimer)

@@ -1,8 +1,8 @@
 # PinSavePro website pages by language
 
-PinSavePro is available in six languages. Choose a language to see its tools, guides and policies.
+PinSavePro is available in seven languages. Choose a language to see its tools, guides and policies.
 
-[English](#english) · [Español](#español) · [Português (Brasil)](#português-brasil) · [हिन्दी](#हिन्दी) · [Bahasa Indonesia](#bahasa-indonesia) · [Русский](#русский)
+[English](#english) · [Español](#español) · [Português (Brasil)](#português-brasil) · [हिन्दी](#हिन्दी) · [Bahasa Indonesia](#bahasa-indonesia) · [Русский](#русский) · [Deutsch](#deutsch)
 
 ## English
 
@@ -185,6 +185,28 @@ The [terms of service](https://pinsavepro.com/terms) are in English.
 - [Отказ от ответственности](https://pinsavepro.com/ru/disclaimer)
 
 GIF, Reels, Idea Pin and Story Pin pages are not available in Russian. Use the English tools for those formats.
+
+The [terms of service](https://pinsavepro.com/terms) are in English.
+
+## Deutsch
+
+**Tools**
+
+- [Pinterest Downloader für Videos, Bilder und GIFs](https://pinsavepro.com/de)
+
+**Guides**
+
+- [Pin heruntergeladen: Wo ist die Datei?](de/datei-finden.md)
+
+**Company and legal**
+
+- [Kontakt](https://pinsavepro.com/de/contact)
+- [Datenschutzerklärung](https://pinsavepro.com/de/privacy)
+- [Cookies](https://pinsavepro.com/de/cookies)
+- [Urheberrecht und DMCA](https://pinsavepro.com/de/dmca)
+- [Haftungsausschluss](https://pinsavepro.com/de/disclaimer)
+
+German has one page for every format, so there are no separate video, image or GIF pages.
 
 The [terms of service](https://pinsavepro.com/terms) are in English.
 
