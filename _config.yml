@@ -26,6 +26,22 @@ defaults:
     values:
       description: "Cara menyimpan video dari pin Pinterest publik di Android, iPhone dan laptop, plus solusi jika unduhan gagal."
   - scope:
+      path: "docs/pin-check.md"
+    values:
+      description: "Four quick checks that show whether a Pinterest pin can be downloaded, and what each error message means."
+  - scope:
+      path: "docs/hi/photo-guide.md"
+    values:
+      description: "Pinterest से सेव की गई फ़ोटो Android, iPhone और PC पर कहाँ मिलती है, और WebP फ़ाइल कैसे खोलें।"
+  - scope:
+      path: "docs/ru/gde-video.md"
+    values:
+      description: "Где искать видео из Пинтереста на iPhone, Android и компьютере и что делать, если скачалась картинка."
+  - scope:
+      path: "docs/pt/guia-videos.md"
+    values:
+      description: "Onde encontrar o vídeo do Pinterest baixado no Android, iPhone ou PC e o que fazer se vier sem som ou como imagem."
+  - scope:
       path: "docs/es/guia-videos.md"
     values:
       description: "Dónde encontrar un video de Pinterest guardado en iPhone, Android o PC, y soluciones a cinco fallos frecuentes."

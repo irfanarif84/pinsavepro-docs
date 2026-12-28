@@ -1,5 +1,10 @@
 # PinSavePro changelog
 
+## Documentation update — 28 December 2026
+
+- Added a two-minute check that shows whether a pin can be downloaded.
+- Added guides in Portuguese, Hindi and Russian about where saved files go.
+
 ## Documentation update — 25 December 2026
 
 - Added two guides in Spanish: where saved videos go and how to fix failed downloads, and what can be saved from an Idea Pin.
