@@ -10,6 +10,7 @@ PinSavePro is a free online downloader for supported public Pinterest pins. No a
 - हिन्दी: [Pinterest डाउनलोडर](https://pinsavepro.com/hi)
 - Bahasa Indonesia: [Download Pinterest](https://pinsavepro.com/id)
 - Русский: [Скачать с Пинтерест](https://pinsavepro.com/ru)
+- Deutsch: [Pinterest Downloader für Videos, Bilder und GIFs](https://pinsavepro.com/de)
 
 [Complete website page directory](languages.md) — tools, guides, support and legal pages by language.
 
@@ -25,7 +26,7 @@ PinSavePro is a free online downloader for supported public Pinterest pins. No a
 - [Frequently asked questions](FAQ.md)
 - [Supported browsers](supported-browsers.md)
 - [Supported devices](supported-devices.md)
-- [Troubleshooting](troubleshooting.md) · [Can this pin be downloaded?](pin-check.md)
+- [Troubleshooting](troubleshooting.md) · [Can this pin be downloaded?](pin-check.md) · [Deutsch: Datei finden](de/datei-finden.md)
 - [Privacy](privacy.md)
 - [Terms](terms.md)
 - [Roadmap](roadmap.md)

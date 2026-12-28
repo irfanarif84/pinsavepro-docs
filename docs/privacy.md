@@ -10,6 +10,7 @@ No account registration is required to use the downloader. This guide is not a s
 - हिन्दी: [गोपनीयता नीति](https://pinsavepro.com/hi/privacy)
 - Bahasa Indonesia: [Kebijakan privasi](https://pinsavepro.com/id/privacy)
 - Русский: [Политика конфиденциальности](https://pinsavepro.com/ru/privacy)
+- Deutsch: [Datenschutzerklärung](https://pinsavepro.com/de/privacy)
 
 ## Cookie policy by language
 
@@ -19,5 +20,6 @@ No account registration is required to use the downloader. This guide is not a s
 - हिन्दी: [कुकी नीति](https://pinsavepro.com/hi/cookies)
 - Bahasa Indonesia: [Kebijakan cookie](https://pinsavepro.com/id/cookies)
 - Русский: [Политика cookie](https://pinsavepro.com/ru/cookies)
+- Deutsch: [Cookies](https://pinsavepro.com/de/cookies)
 
 [Website support](https://pinsavepro.com/contact)
